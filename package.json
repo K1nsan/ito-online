@@ -1,0 +1,1 @@
+{"description":"友達とオンラインで遊ぶ協力カードゲーム（非公式ファンメイド）","engines":{"node":">=18"},"license":"UNLICENSED","main":"server.js","name":"ito-online","private":true,"scripts":{"start":"node server.js","test":"node --test test/game.test.js"},"version":"1.0.0"}
